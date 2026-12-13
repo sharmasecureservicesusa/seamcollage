@@ -3,6 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    image: sharmasecureservicesusa/seamcollage:latest
     container_name: seamcollage-app
     restart: unless-stopped
     ports:

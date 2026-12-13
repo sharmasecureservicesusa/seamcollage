@@ -1,5 +1,5 @@
-import React, { useState, useRef, useEffect } from "react";
-import { Image as ImageIcon, Download, Sliders, Layers, Sparkles, CheckCircle2 } from "lucide-react";
+import { useState, useRef, useEffect } from "react";
+import { Download, Layers, CheckCircle2 } from "lucide-react";
 import { solveSeamCollageLayout, LayoutPlan } from "./engine/layout";
 
 export function App() {
